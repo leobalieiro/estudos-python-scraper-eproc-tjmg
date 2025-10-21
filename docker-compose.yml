@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  scraper:
+    build: .
+    container_name: python_scraper
+    volumes:
+      - .:/app
+    # command: ["python", "scraper.py"]
+    # restart: unless-stopped
